@@ -26,7 +26,7 @@ const FuncoesDeCalculo: React.FC = () => {
     <div className="funcoes-card">
       {/* HEADER */}
       <div className="funcoes-header" onClick={() => setOpen(!open)}>
-        <h2>📘 Funções Matemáticas</h2>
+        <h2>📘 Lista de Funções Matemáticas</h2>
         <button className="btn-collapse"> Clieque para {open ? "fechar" : "abrir"}</button>
       </div>
 
@@ -50,3 +50,4 @@ const FuncoesDeCalculo: React.FC = () => {
 };
 
 export default FuncoesDeCalculo;
+  
