@@ -1,0 +1,80 @@
+.funcoes-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+  margin-top: 24px;
+}
+
+.funcoes-card h2 {
+  margin-bottom: 16px;
+}
+
+.funcoes-lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .funcoes-lista {
+    grid-template-columns: 1fr;
+  }
+}
+
+.funcao-item {
+  background: #f4f6f8;
+  border-radius: 10px;
+  padding: 12px 14px;
+  border: 1px solid black;
+}
+
+.funcao-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sintaxe {
+  font-family: monospace;
+  background: #e1e5ea;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.funcao-item p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.funcao-item code {
+  font-size: 13px;
+  color: #333;
+}
+
+.funcoes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.btn-collapse{
+  width: 35%;
+  padding: 20px;
+  border: 1px solid black;
+  background-color: cadetblue;
+  cursor: pointer;
+}
+
+/* COLLAPSE */
+.funcoes-collapse {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease;
+}
+
+.funcoes-collapse.open {
+  max-height: 1200px; /* valor alto suficiente */
+  margin-top: 16px;
+}
+
